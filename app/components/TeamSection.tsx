@@ -36,7 +36,7 @@ export default function TeamSection({
         {/* Header */}
         <div className="mb-10">
           <span className="text-xs font-semibold uppercase tracking-[0.3em]" style={{ color: accentColor + '80' }}>{label}</span>
-          <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] mt-2">{title}</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] mt-2 uppercase">{title}</h2>
         </div>
 
         {/* Main spotlight */}

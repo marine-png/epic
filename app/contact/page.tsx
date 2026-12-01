@@ -20,7 +20,7 @@ export default function ContactPage() {
       <section className="pt-32 pb-20 bg-[#0f1e3c] text-white">
         <div className="max-w-4xl mx-auto px-6">
           <span className="inline-block text-xs font-semibold uppercase tracking-[0.25em] bg-white/10 px-3 py-1 rounded mb-6 text-[#C9A96E]">Contact</span>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Contactez l&apos;équipe EPIC dès maintenant</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6 uppercase">Contactez l&apos;équipe EPIC dès maintenant</h1>
           <p className="text-lg text-white/75 leading-relaxed max-w-2xl">
             Vous avez un projet d&apos;entreprise, un investissement patrimonial ou immobilier en France ? Remplissez le formulaire ci-dessous et notre équipe d&apos;experts vous accompagnera dans toutes les étapes.
           </p>
@@ -33,7 +33,7 @@ export default function ContactPage() {
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-5 gap-12">
           {/* Form */}
           <div className="md:col-span-3">
-            <h2 className="text-2xl font-bold text-[#0f1e3c] mb-8">Formulaire de contact</h2>
+            <h2 className="text-2xl font-bold text-[#0f1e3c] mb-8 uppercase">Formulaire de contact</h2>
 
             {sent ? (
               <div className="bg-[#EEFAF4] border border-[#2D6A4F]/20 rounded-2xl p-8 text-center">
@@ -91,7 +91,7 @@ export default function ContactPage() {
 
           {/* Info */}
           <div className="md:col-span-2 space-y-6">
-            <h2 className="text-2xl font-bold text-[#0f1e3c]">Autres moyens de contact</h2>
+            <h2 className="text-2xl font-bold text-[#0f1e3c] uppercase">Autres moyens de contact</h2>
 
             <div className="bg-gray-50 rounded-2xl p-6 space-y-5">
               <div className="flex items-start gap-4">

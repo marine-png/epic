@@ -15,7 +15,7 @@ export default function AProposPage() {
       <section className="pt-32 pb-20 relative overflow-hidden" style={{ backgroundColor: '#C9A96E' }}>
         <div className="max-w-4xl mx-auto px-6 relative z-10">
           <span className="inline-block text-xs font-semibold uppercase tracking-[0.25em] bg-[#0f1e3c]/15 px-3 py-1 rounded mb-6 text-[#0f1e3c]">Notre équipe</span>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6 text-[#0f1e3c]">Rencontrez l&apos;équipe EPIC</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6 text-[#0f1e3c] uppercase">Rencontrez l&apos;équipe EPIC</h1>
           <p className="text-xl font-medium mb-6 text-[#0f1e3c]/80">Notre projet, c&apos;est votre réussite.</p>
           <p className="text-lg text-[#0f1e3c]/70 leading-relaxed max-w-2xl">
             EPIC est un groupe de spécialistes qui accompagne entrepreneurs, investisseurs et porteurs de projets dans la réussite de leurs projets en France. Notre approche est personnalisée, pluridisciplinaire et orientée résultats.
@@ -32,7 +32,7 @@ export default function AProposPage() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-14">
             <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#C9A96E]">Notre identité</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] mt-3 mb-3">Ce qui nous définit</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] mt-3 mb-3 uppercase">Ce qui nous définit</h2>
             <div className="w-12 h-1 bg-[#C9A96E] mx-auto" />
           </div>
           <ChainSection />
@@ -43,7 +43,7 @@ export default function AProposPage() {
       <section className="py-24 bg-white">
         <div className="max-w-2xl mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0f1e3c] mb-4">Notre équipe</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#0f1e3c] mb-4 uppercase">Notre équipe</h2>
             <div className="w-16 h-1 bg-[#C9A96E] mx-auto" />
           </div>
           <CompassTeam />
@@ -53,7 +53,7 @@ export default function AProposPage() {
       {/* CTA — fond doré */}
       <section className="py-16 text-center" style={{ backgroundColor: '#C9A96E' }}>
         <div className="max-w-xl mx-auto px-6">
-          <h2 className="text-2xl font-bold text-[#0f1e3c] mb-4">Parlons de votre projet</h2>
+          <h2 className="text-2xl font-bold text-[#0f1e3c] mb-4 uppercase">Parlons de votre projet</h2>
           <p className="text-[#0f1e3c]/70 mb-8">Nous serons ravis d&apos;échanger avec vous et de vous accompagner dans vos projets en France.</p>
           <Link href="/contact" className="inline-block bg-[#0f1e3c] text-white font-semibold px-8 py-3 rounded hover:bg-[#1a2f54] transition-colors">
             Nous contacter →

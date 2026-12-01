@@ -72,7 +72,7 @@ export default function EntreprisePage() {
             {/* Gauche */}
             <div className="lg:w-80 flex-shrink-0">
               <div className="w-10 h-0.5 bg-[#C9A96E] mb-6" />
-              <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] leading-tight mb-5">Une approche gagnant-gagnant</h2>
+              <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] leading-tight mb-5 uppercase">Une approche gagnant-gagnant</h2>
               <p className="text-sm text-gray-500 leading-relaxed">
                 Nous travaillons avec des partenaires de confiance — notaires, banques, experts-comptables — pour sécuriser et accélérer votre projet à chaque étape.
               </p>
@@ -101,7 +101,7 @@ export default function EntreprisePage() {
       <section className="py-20 bg-[#0f1e3c]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="mb-10">
-            <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">Nos services pour votre entreprise</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 uppercase">Nos services pour votre entreprise</h2>
             <div className="w-12 h-1 bg-[#C9A96E]" />
           </div>
           <ServicesTabs services={services} color={COLOR} />
@@ -118,7 +118,7 @@ export default function EntreprisePage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="mb-12 text-center">
             <div className="w-12 h-0.5 bg-[#C9A96E] mx-auto mb-4" />
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c]">Comment ça marche ?</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-[#0f1e3c] uppercase">Comment ça marche ?</h2>
           </div>
           <div className="flex justify-center">
             <ProcessSteps steps={steps} color={COLOR} />
@@ -162,7 +162,7 @@ export default function EntreprisePage() {
       {/* CTA international */}
       <section className="py-20 bg-[#0f1e3c] text-white">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">Démarrer un projet en France</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-4 uppercase">Démarrer un projet en France</h2>
           <p className="text-white/75 mb-8 leading-relaxed">
             Vous êtes un investisseur ou entrepreneur international et souhaitez créer ou acquérir une entreprise en France ? EPIC vous accompagne à chaque étape pour sécuriser votre implantation, structurer votre projet et faciliter vos démarches administratives et financières.
           </p>
@@ -175,7 +175,7 @@ export default function EntreprisePage() {
       {/* Autres pôles */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-xl font-bold text-[#0f1e3c] mb-8 text-center">Découvrez nos autres domaines d&apos;expertise</h2>
+          <h2 className="text-xl font-bold text-[#0f1e3c] mb-8 text-center uppercase">Découvrez nos autres domaines d&apos;expertise</h2>
           <div className="grid sm:grid-cols-2 gap-6">
             <Link href="/patrimoine" className="flex items-center gap-4 bg-white p-6 rounded-xl border border-gray-100 hover:shadow-md transition-all">
               <div className="w-10 h-10 rounded-lg bg-[#EEFAF4] flex items-center justify-center text-xl">📊</div>

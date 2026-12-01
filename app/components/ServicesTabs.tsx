@@ -23,7 +23,7 @@ export default function ServicesTabs({
       <div className="w-full lg:w-[48%] flex-shrink-0 flex flex-col gap-2">
         {heading && (
           <div className="mb-6">
-            <h2 className={`text-2xl md:text-3xl font-bold mb-3 ${dark ? 'text-white' : 'text-[#0f1e3c]'}`}>{heading}</h2>
+            <h2 className={`text-2xl md:text-3xl font-bold mb-3 uppercase ${dark ? 'text-white' : 'text-[#0f1e3c]'}`}>{heading}</h2>
             <div className="w-12 h-1 bg-[#C9A96E]" />
           </div>
         )}
