@@ -67,7 +67,7 @@ export default function ImmobilierPage() {
         color={COLOR}
         label="Pôle Immobilier"
         title="Conseil et accompagnement immobilier en France"
-        description="EPIC accompagne entrepreneurs, investisseurs et porteurs de projets dans leurs projets immobiliers en France. Un suivi personnalisé et multilingue pour sécuriser vos acquisitions."
+        description="EPIC accompagne particuliers, entrepreneurs et investisseurs dans leurs projets immobiliers en France. Un suivi personnalisé et multilingue pour sécuriser vos acquisitions."
         cta={{ label: "Nous contacter pour votre projet immobilier", href: "/contact" }}
         activeLetter="I"
       />
