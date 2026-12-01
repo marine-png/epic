@@ -20,12 +20,11 @@ export default function ContactPage() {
       <section className="pt-32 pb-20 bg-[#0f1e3c] text-white">
         <div className="max-w-4xl mx-auto px-6">
           <span className="inline-block text-xs font-semibold uppercase tracking-[0.25em] bg-white/10 px-3 py-1 rounded mb-6 text-[#C9A96E]">Contact</span>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6 uppercase">Contactez l&apos;équipe EPIC dès maintenant</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6 uppercase">Contactez-nous dès maintenant</h1>
           <p className="text-lg text-white/75 leading-relaxed max-w-2xl">
             Vous avez un projet d&apos;entreprise, un investissement patrimonial ou immobilier en France ? Remplissez le formulaire ci-dessous et notre équipe d&apos;experts vous accompagnera dans toutes les étapes.
           </p>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 h-16 bg-white" style={{ clipPath: 'ellipse(55% 100% at 50% 100%)' }} />
       </section>
 
       {/* Form + Info */}
