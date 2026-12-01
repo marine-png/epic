@@ -6,8 +6,8 @@ import ServicesTabs from '../components/ServicesTabs';
 import TeamSection from '../components/TeamSection';
 
 export const metadata: Metadata = {
-  title: 'EPIC – Conseil en immobilier professionnel et investissement en France',
-  description: "EPIC accompagne entrepreneurs et investisseurs dans leurs projets immobiliers en France : locaux commerciaux, fonds de commerce, investissements locatifs et résidences secondaires.",
+  title: 'EPIC – Conseil en immobilier en France',
+  description: "EPIC accompagne particuliers, entrepreneurs et investisseurs dans leurs projets immobiliers en France : résidence principale, investissement locatif, locaux commerciaux et fonds de commerce.",
 };
 
 const COLOR = '#C9601A';
@@ -55,7 +55,7 @@ const services = [
 
 const steps = [
   { num: "01", title: "Prise de contact", desc: "Vous nous expliquez votre projet et vos objectifs immobiliers.", cta: { label: "Demander un rendez-vous", href: "/contact" } },
-  { num: "02", title: "Analyse de vos besoins", desc: "Définition précise du type de bien (professionnel ou investissement), localisation et budget." },
+  { num: "02", title: "Analyse de vos besoins", desc: "Définition précise de votre projet (résidentiel, professionnel ou investissement), localisation et budget." },
   { num: "03", title: "Recherche et sélection", desc: "Identification des biens adaptés à votre projet immobilier." },
   { num: "04", title: "Acquisition et suivi", desc: "Accompagnement dans la négociation, la sécurisation juridique et le suivi stratégique de votre projet." },
 ];
@@ -129,9 +129,9 @@ export default function ImmobilierPage() {
       {/* CTA international */}
       <section className="py-20 text-white" style={{ backgroundColor: COLOR }}>
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4 uppercase">Acheter un bien immobilier en France</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-4 uppercase">Votre projet immobilier en France</h2>
           <p className="text-white/75 mb-8 leading-relaxed">
-            Vous êtes un investisseur international et souhaitez acquérir un bien immobilier en France ? EPIC vous accompagne dans la recherche, l&apos;acquisition et la sécurisation de vos projets immobiliers, qu&apos;ils soient professionnels ou à vocation d&apos;investissement.
+            Particulier, entrepreneur ou investisseur, vous souhaitez acquérir un bien en France ? EPIC vous accompagne dans la recherche, l&apos;acquisition et la sécurisation de votre projet, qu&apos;il soit résidentiel, professionnel ou à vocation d&apos;investissement.
           </p>
           <Link href="/contact" className="inline-block bg-white font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors" style={{ color: COLOR }}>
             Nous contacter →
