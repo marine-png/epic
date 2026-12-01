@@ -169,23 +169,28 @@ export default function EntreprisePage() {
       </section>
 
       {/* Autres pôles */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16 bg-gray-50 border-t border-gray-200">
         <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-xl font-bold text-[#0f1e3c] mb-8 text-center uppercase">Découvrez nos autres domaines d&apos;expertise</h2>
-          <div className="grid sm:grid-cols-2 gap-6">
-            <Link href="/patrimoine" className="flex items-center gap-4 bg-white p-6 rounded-xl border border-gray-100 hover:shadow-md transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#EEFAF4] flex items-center justify-center text-xl">📊</div>
-              <div>
-                <p className="font-semibold text-[#2D6A4F]">Patrimoine</p>
-                <p className="text-xs text-gray-500">Gestion et optimisation de patrimoine</p>
-              </div>
+          <div className="flex flex-col md:flex-row divide-y md:divide-y-0 md:divide-x divide-gray-200">
+            {/* Gauche — titre */}
+            <div className="md:w-1/3 pr-0 md:pr-12 pb-8 md:pb-0 flex flex-col justify-center">
+              <div className="w-8 h-0.5 bg-[#C9A96E] mb-4" />
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 mb-2">Nos pôles</p>
+              <h2 className="text-lg font-bold text-[#0f1e3c] uppercase leading-snug">Découvrez nos autres domaines d&apos;expertise</h2>
+            </div>
+            {/* Milieu — Patrimoine */}
+            <Link href="/patrimoine" className="group md:w-1/3 px-0 md:px-12 py-8 md:py-0 flex flex-col justify-center hover:bg-white transition-colors duration-200">
+              <div className="w-6 h-0.5 mb-4 transition-all duration-200 group-hover:w-10" style={{ backgroundColor: '#2D6A4F' }} />
+              <p className="font-bold text-base uppercase tracking-wide mb-1" style={{ color: '#2D6A4F' }}>Patrimoine</p>
+              <p className="text-sm text-gray-500 leading-relaxed">Gestion et optimisation de patrimoine</p>
+              <span className="mt-4 text-xs font-semibold text-gray-400 group-hover:text-[#2D6A4F] transition-colors">Voir le pôle →</span>
             </Link>
-            <Link href="/immobilier" className="flex items-center gap-4 bg-white p-6 rounded-xl border border-gray-100 hover:shadow-md transition-all">
-              <div className="w-10 h-10 rounded-lg bg-[#FDF3EC] flex items-center justify-center text-xl">🏠</div>
-              <div>
-                <p className="font-semibold text-[#C9601A]">Immobilier</p>
-                <p className="text-xs text-gray-500">Immobilier professionnel et investissement</p>
-              </div>
+            {/* Droite — Immobilier */}
+            <Link href="/immobilier" className="group md:w-1/3 px-0 md:px-12 py-8 md:py-0 flex flex-col justify-center hover:bg-white transition-colors duration-200">
+              <div className="w-6 h-0.5 mb-4 transition-all duration-200 group-hover:w-10" style={{ backgroundColor: '#C9601A' }} />
+              <p className="font-bold text-base uppercase tracking-wide mb-1" style={{ color: '#C9601A' }}>Immobilier</p>
+              <p className="text-sm text-gray-500 leading-relaxed">Conseil en immobilier et investissement</p>
+              <span className="mt-4 text-xs font-semibold text-gray-400 group-hover:text-[#C9601A] transition-colors">Voir le pôle →</span>
             </Link>
           </div>
         </div>
