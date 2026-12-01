@@ -14,14 +14,15 @@ const COLOR = '#1B3A6B';
 
 const services = [
   {
-    title: "Étude de faisabilité",
-    desc: "Nous analysons la cohérence globale de votre projet avant toute prise de décision. Cela inclut l'évaluation du prix d'acquisition en lien avec les performances financières (bilan, compte de résultat) et la réalité du marché.",
-    livrable: "Synthèse claire avec recommandations.",
+    title: "Étude de faisabilité & financement",
+    desc: "Nous analysons la cohérence globale de votre projet et évaluons votre capacité de financement avant toute décision, pour vous permettre d'avancer avec clarté et sécurité.",
+    bullets: ["Évaluation du prix d'acquisition au regard des performances financières", "Analyse de votre capacité d'emprunt et de la faisabilité du projet", "Validation globale avant tout engagement (compromis, négociation)"],
+    livrable: "Synthèse complète avec recommandations financières.",
   },
   {
-    title: "Financement",
-    desc: "Nous évaluons en amont votre capacité à obtenir un financement afin de sécuriser votre projet. Cette analyse permet d'engager vos démarches (compromis, négociation) avec une vision réaliste.",
-    livrable: "Synthèse financière et recommandations.",
+    title: "Intermédiation",
+    desc: "Nous coordonnons l'ensemble des parties prenantes de votre projet — banques, notaires, experts-comptables, avocats — pour fluidifier les échanges et vous éviter de gérer chaque interlocuteur séparément.",
+    livrable: "Suivi coordonné jusqu'à la finalisation de votre projet.",
   },
   {
     title: "Business plan & prévisionnel financier",
@@ -37,11 +38,6 @@ const services = [
   {
     title: "Création d'entreprise",
     desc: "Nous vous accompagnons dans le choix de la structure juridique la plus adaptée à votre projet et à vos objectifs.",
-  },
-  {
-    title: "Développement d'entreprise",
-    desc: "Nous intervenons dans la structuration et la croissance de votre activité.",
-    bullets: ["Organisation et stratégie", "Optimisation des performances", "Suivi opérationnel"],
   },
 ];
 
