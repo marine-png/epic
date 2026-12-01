@@ -140,7 +140,7 @@ export default function Home() {
         </div>
 
         {/* Droite — logo */}
-        <div className="flex-1 flex items-center justify-center lg:justify-start relative py-20 lg:py-0 min-h-[50vh] lg:min-h-screen lg:pl-4 lg:pr-16 xl:pr-24">
+        <div className="flex-1 flex items-center justify-center lg:justify-start relative py-10 lg:py-0 lg:pl-4 lg:pr-16 xl:pr-24">
           {/* Glow doré derrière le logo */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
             <div className="w-[600px] h-[600px] rounded-full bg-[#C9A96E]/8 blur-3xl" />
