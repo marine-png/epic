@@ -35,7 +35,7 @@ const services = [
   },
   {
     title: "Investissements et diversification",
-    desc: "Nous vous aidons à structurer et diversifier votre patrimoine en fonction de vos objectifs et de votre profil.",
+    desc: "Nous vous aidons à structurer et diversifier votre patrimoine en fonction de vos objectifs et de votre profil, en combinant solutions financières et immobilières.",
     bullets: [
       "Définition de stratégies d'investissement adaptées",
       "Sélection de solutions immobilières et financières",

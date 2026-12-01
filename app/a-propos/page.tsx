@@ -18,7 +18,7 @@ export default function AProposPage() {
           <h1 className="text-4xl md:text-5xl font-bold mb-6 text-[#0f1e3c] uppercase">Rencontrez l&apos;équipe EPIC</h1>
           <p className="text-xl font-medium mb-6 text-[#0f1e3c]/80">Notre projet, c&apos;est votre réussite.</p>
           <p className="text-lg text-[#0f1e3c]/70 leading-relaxed max-w-2xl">
-            EPIC est un groupe de spécialistes qui accompagne particuliers, entrepreneurs et investisseurs dans la réussite de leurs projets en France. Notre approche est personnalisée, pluridisciplinaire et orientée résultats.
+            EPIC est un groupe de spécialistes qui accompagne particuliers, entrepreneurs et investisseurs dans la réussite de leurs projets en France. Nos trois pôles — <Link href="/entreprise" className="font-semibold text-[#0f1e3c] underline decoration-[#0f1e3c]/30 hover:decoration-[#0f1e3c]">Entreprise</Link>, <Link href="/patrimoine" className="font-semibold text-[#0f1e3c] underline decoration-[#0f1e3c]/30 hover:decoration-[#0f1e3c]">Patrimoine</Link> et <Link href="/immobilier" className="font-semibold text-[#0f1e3c] underline decoration-[#0f1e3c]/30 hover:decoration-[#0f1e3c]">Immobilier</Link> — couvrent l&apos;ensemble de vos besoins avec une approche personnalisée et orientée résultats.
           </p>
           <Link href="/contact" className="inline-block mt-8 border border-[#0f1e3c]/40 text-[#0f1e3c] font-medium px-6 py-3 rounded hover:bg-[#0f1e3c]/10 transition-colors">
             Contactez-nous →
