@@ -3,7 +3,7 @@ import { useState, FormEvent } from 'react';
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ name: '', email: '', phone: '', country: '', requestType: '', timeline: '', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', phonePrefix: '+33', phone: '', country: '', requestType: '', timeline: '', message: '' });
   const [poles, setPoles] = useState<string[]>([]);
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
@@ -70,12 +70,35 @@ export default function ContactPage() {
                 <div className="grid sm:grid-cols-2 gap-5">
                   <div>
                     <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1.5">Téléphone <span className="text-red-500">*</span></label>
-                    <input
-                      id="phone" name="phone" type="tel" required
-                      value={form.phone} onChange={handleChange}
-                      className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
-                      placeholder="+33 6 00 00 00 00"
-                    />
+                    <div className="flex gap-2">
+                      <select
+                        name="phonePrefix"
+                        value={form.phonePrefix} onChange={handleChange}
+                        className="border border-gray-200 rounded-lg px-3 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors bg-white text-gray-700 w-28 flex-shrink-0"
+                      >
+                        <option value="+33">🇫🇷 +33</option>
+                        <option value="+32">🇧🇪 +32</option>
+                        <option value="+41">🇨🇭 +41</option>
+                        <option value="+352">🇱🇺 +352</option>
+                        <option value="+1">🇺🇸 +1</option>
+                        <option value="+44">🇬🇧 +44</option>
+                        <option value="+49">🇩🇪 +49</option>
+                        <option value="+34">🇪🇸 +34</option>
+                        <option value="+39">🇮🇹 +39</option>
+                        <option value="+212">🇲🇦 +212</option>
+                        <option value="+213">🇩🇿 +213</option>
+                        <option value="+216">🇹🇳 +216</option>
+                        <option value="+221">🇸🇳 +221</option>
+                        <option value="+225">🇨🇮 +225</option>
+                        <option value="+237">🇨🇲 +237</option>
+                      </select>
+                      <input
+                        id="phone" name="phone" type="tel" required
+                        value={form.phone} onChange={handleChange}
+                        className="flex-1 border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
+                        placeholder="6 00 00 00 00"
+                      />
+                    </div>
                   </div>
                   <div>
                     <label htmlFor="country" className="block text-sm font-medium text-gray-700 mb-1.5">Pays de résidence</label>
