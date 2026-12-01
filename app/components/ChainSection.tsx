@@ -27,7 +27,7 @@ const ITEMS: Item[] = [
   {
     num: '04', title: 'Nos engagements',
     bullets: [
-      { label: 'Accompagnement personnalisé', desc: "Chaque client est unique — nous adaptons notre approche qu'il s'agisse d'un projet national ou international." },
+      { label: 'Accompagnement personnalisé', desc: "Chaque client est unique — nous adaptons notre approche à chaque profil, qu'il soit français ou international." },
       { label: 'Expertise pluridisciplinaire', desc: "Entreprise, Patrimoine et Immobilier : trois pôles qui travaillent ensemble pour votre projet global." },
       { label: 'Suivi de A à Z', desc: "Nous ne disparaissons pas après la signature. Nous restons à vos côtés jusqu'au succès complet de votre projet." },
     ],
