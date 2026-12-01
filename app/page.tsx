@@ -32,7 +32,7 @@ const poles = [
       'Gestion et optimisation de patrimoine',
       'Stratégie fiscale et financière',
       'Transmission et succession',
-      'Accompagnement dédié aux ressortissants français',
+
     ],
   },
   {
