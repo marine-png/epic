@@ -15,7 +15,7 @@ const COLOR = '#C9601A';
 const services = [
   {
     title: "Immobilier professionnel",
-    desc: "Pour les entrepreneurs et investisseurs actifs, nous proposons un accompagnement complet dans la recherche et l'acquisition de locaux commerciaux et fonds de commerce, avec nos conseillers en entreprise pour sécuriser vos projets et structurer vos investissements.",
+    desc: "Nous accompagnons les entrepreneurs dans la recherche et l'acquisition de locaux commerciaux et fonds de commerce, en coordonnant l'ensemble des intervenants pour sécuriser votre projet.",
     bullets: [
       "Identification de biens adaptés à votre activité",
       "Analyse du marché immobilier local et régional",
@@ -24,14 +24,32 @@ const services = [
     ],
   },
   {
+    title: "Immobilier particulier",
+    desc: "Que vous souhaitiez acheter votre résidence principale, une résidence secondaire ou un bien en France, nous vous guidons à chaque étape pour concrétiser votre projet en toute sérénité.",
+    bullets: [
+      "Définition de votre projet et de vos critères de recherche",
+      "Accompagnement dans la recherche et la sélection du bien",
+      "Suivi des démarches jusqu'à la signature",
+    ],
+  },
+  {
     title: "Immobilier pour investissement",
-    desc: "Pour les investisseurs privés, nous vous aidons à structurer et sécuriser vos placements immobiliers en France, en complément de notre expertise en gestion patrimoniale pour optimiser vos investissements et votre fiscalité.",
+    desc: "Nous vous aidons à structurer et sécuriser vos placements immobiliers en France, que vous soyez particulier ou professionnel, en optimisant la rentabilité et la fiscalité de votre investissement.",
     bullets: [
       "Acquisition de biens locatifs, résidences secondaires ou immeubles de rapport",
       "Analyse de rentabilité et planification financière",
-      "Suivi et conseil stratégique pour sécuriser vos investissements",
       "Optimisation fiscale spécifique à l'investissement immobilier",
     ],
+  },
+  {
+    title: "Financement immobilier",
+    desc: "Particulier ou professionnel, nous vous accompagnons dans la structuration et l'obtention de votre financement immobilier. Nous faisons le lien entre vous et les établissements bancaires pour maximiser vos chances d'obtenir les meilleures conditions.",
+    bullets: [
+      "Analyse de votre capacité d'emprunt et faisabilité du projet",
+      "Montage et optimisation du dossier de financement",
+      "Coordination avec les banques et suivi des négociations",
+    ],
+    livrable: "Dossier de financement structuré et accompagnement bancaire.",
   },
 ];
 
@@ -48,7 +66,7 @@ export default function ImmobilierPage() {
       <SectionBanner
         color={COLOR}
         label="Pôle Immobilier"
-        title="Conseil et accompagnement en immobilier professionnel et investissement"
+        title="Conseil et accompagnement immobilier en France"
         description="EPIC accompagne entrepreneurs, investisseurs et porteurs de projets dans leurs projets immobiliers en France. Un suivi personnalisé et multilingue pour sécuriser vos acquisitions."
         cta={{ label: "Nous contacter pour votre projet immobilier", href: "/contact" }}
         activeLetter="I"
