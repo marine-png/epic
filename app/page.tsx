@@ -126,7 +126,7 @@ export default function Home() {
         <div className="flex-1 flex flex-col justify-center px-10 md:px-16 lg:pl-28 lg:pr-8 xl:pl-36 xl:pr-10 pt-24 pb-10 lg:py-14">
           <AnimatedHeroTitle />
           <p className="text-lg text-white/75 leading-relaxed mb-4 max-w-lg">
-            Chez EPIC, nous accompagnons entrepreneurs et investisseurs dans leurs projets en France. Nos conseillers vous guident à chaque étape avec une approche globale, claire et personnalisée.
+            Chez EPIC, nous accompagnons particuliers, entrepreneurs et investisseurs dans leurs projets en France. Nos conseillers vous guident à chaque étape avec une approche globale, claire et personnalisée.
           </p>
           <p className="text-sm text-white/50 mb-10">Nous intervenons partout en France, auprès d&apos;une clientèle nationale et internationale.</p>
           <div className="flex flex-wrap gap-4">
