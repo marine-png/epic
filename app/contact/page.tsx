@@ -3,6 +3,8 @@ import { useState, FormEvent } from 'react';
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
   const [form, setForm] = useState({ name: '', email: '', phonePrefix: '+33', phone: '', country: '', requestType: '', timeline: '', message: '' });
   const [poles, setPoles] = useState<string[]>([]);
 
@@ -14,9 +16,23 @@ export default function ContactPage() {
     setPoles(prev => prev.includes(pole) ? prev.filter(p => p !== pole) : [...prev, pole]);
   }
 
-  function handleSubmit(e: FormEvent) {
+  async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    setSent(true);
+    setLoading(true);
+    setError('');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, poles }),
+      });
+      if (!res.ok) throw new Error();
+      setSent(true);
+    } catch {
+      setError('Une erreur est survenue. Veuillez réessayer ou nous contacter par email.');
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -181,8 +197,9 @@ export default function ContactPage() {
                     placeholder="Décrivez votre projet ou votre question…"
                   />
                 </div>
-                <button type="submit" className="w-full bg-[#1B3A6B] text-white font-semibold py-4 rounded-lg hover:bg-[#0f2347] transition-colors">
-                  Envoyer ma demande
+                {error && <p className="text-sm text-red-600 text-center">{error}</p>}
+                <button type="submit" disabled={loading} className="w-full bg-[#1B3A6B] text-white font-semibold py-4 rounded-lg hover:bg-[#0f2347] transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                  {loading ? 'Envoi en cours…' : 'Envoyer ma demande'}
                 </button>
                 <p className="text-xs text-gray-400 text-center">Vos informations sont traitées en toute confidentialité.</p>
               </form>
