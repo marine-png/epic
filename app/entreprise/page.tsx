@@ -160,7 +160,7 @@ export default function EntreprisePage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4 uppercase">Démarrer un projet en France</h2>
           <p className="text-white/75 mb-8 leading-relaxed">
-            Vous êtes un investisseur ou entrepreneur international et souhaitez créer ou acquérir une entreprise en France ? EPIC vous accompagne à chaque étape pour sécuriser votre implantation, structurer votre projet et faciliter vos démarches administratives et financières.
+            Vous êtes un investisseur ou entrepreneur et souhaitez créer ou acquérir une entreprise en France ? EPIC vous accompagne à chaque étape pour structurer votre projet et faciliter vos démarches administratives et financières.
           </p>
           <Link href="/contact" className="inline-block bg-[#C9A96E] text-[#0f1e3c] font-bold px-8 py-3 rounded hover:bg-[#e8d4a8] transition-colors">
             Commencez votre projet →
