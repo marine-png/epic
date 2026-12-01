@@ -20,6 +20,7 @@ export default function Footer() {
             Entreprise · Patrimoine · Immobilier · Conseil
           </p>
           <p className="text-sm text-gray-400 mt-2">Notre projet, c&apos;est votre réussite.</p>
+          <p className="text-xs text-gray-500 mt-4">Intervention partout en France · Clientèle nationale et internationale</p>
         </div>
 
         <div>
@@ -53,9 +54,7 @@ export default function Footer() {
             <li><Link href="/immobilier#services" className="text-sm text-gray-400 hover:text-white transition-colors">Financement immobilier</Link></li>
           </ul>
         </div>
-      </div>
 
-      <div className="max-w-7xl mx-auto px-6 pb-10 grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-white/10 pt-10">
         <div>
           <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">À propos & contact</h3>
           <ul className="space-y-2">
@@ -64,9 +63,6 @@ export default function Footer() {
             <li><Link href="/contact" className="text-sm text-gray-400 hover:text-white transition-colors">Nous contacter</Link></li>
             <li><a href="mailto:contact@epi-conseil.com" className="text-sm text-gray-400 hover:text-white transition-colors">contact@epi-conseil.com</a></li>
           </ul>
-        </div>
-        <div className="flex flex-col justify-end">
-          <p className="text-xs text-gray-500">Intervention partout en France · Clientèle nationale et internationale</p>
         </div>
       </div>
 
