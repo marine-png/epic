@@ -3,10 +3,15 @@ import { useState, FormEvent } from 'react';
 
 export default function ContactPage() {
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', phone: '', country: '', requestType: '', timeline: '', message: '' });
+  const [poles, setPoles] = useState<string[]>([]);
 
-  function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) {
+  function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setForm({ ...form, [e.target.name]: e.target.value });
+  }
+
+  function togglePole(pole: string) {
+    setPoles(prev => prev.includes(pole) ? prev.filter(p => p !== pole) : [...prev, pole]);
   }
 
   function handleSubmit(e: FormEvent) {
@@ -62,22 +67,95 @@ export default function ContactPage() {
                     />
                   </div>
                 </div>
-                <div>
-                  <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1.5">Téléphone <span className="text-red-500">*</span></label>
-                  <input
-                    id="phone" name="phone" type="tel" required
-                    value={form.phone} onChange={handleChange}
-                    className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
-                    placeholder="+33 6 00 00 00 00"
-                  />
+                <div className="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1.5">Téléphone <span className="text-red-500">*</span></label>
+                    <input
+                      id="phone" name="phone" type="tel" required
+                      value={form.phone} onChange={handleChange}
+                      className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
+                      placeholder="+33 6 00 00 00 00"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="country" className="block text-sm font-medium text-gray-700 mb-1.5">Pays de résidence</label>
+                    <input
+                      id="country" name="country" type="text"
+                      value={form.country} onChange={handleChange}
+                      className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
+                      placeholder="France, Belgique, Canada…"
+                    />
+                  </div>
                 </div>
+
+                {/* Pôles */}
+                <div>
+                  <p className="block text-sm font-medium text-gray-700 mb-2">Pôle(s) concerné(s)</p>
+                  <div className="flex flex-wrap gap-3">
+                    {[
+                      { label: 'Entreprise', color: '#1B3A6B' },
+                      { label: 'Patrimoine', color: '#2D6A4F' },
+                      { label: 'Immobilier', color: '#C9601A' },
+                    ].map(({ label, color }) => {
+                      const active = poles.includes(label);
+                      return (
+                        <button
+                          key={label}
+                          type="button"
+                          onClick={() => togglePole(label)}
+                          className="flex items-center gap-2 px-4 py-2 rounded-full border text-sm font-medium transition-all"
+                          style={{
+                            borderColor: active ? color : '#e5e7eb',
+                            backgroundColor: active ? color + '15' : 'white',
+                            color: active ? color : '#6b7280',
+                          }}
+                        >
+                          <span className="w-2 h-2 rounded-full" style={{ backgroundColor: active ? color : '#d1d5db' }} />
+                          {label}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div className="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label htmlFor="requestType" className="block text-sm font-medium text-gray-700 mb-1.5">Type de demande</label>
+                    <select
+                      id="requestType" name="requestType"
+                      value={form.requestType} onChange={handleChange}
+                      className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors bg-white text-gray-700"
+                    >
+                      <option value="">Sélectionner…</option>
+                      <option>Première prise de contact</option>
+                      <option>Demande d&apos;information</option>
+                      <option>Prise de rendez-vous</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label htmlFor="timeline" className="block text-sm font-medium text-gray-700 mb-1.5">Délai du projet</label>
+                    <select
+                      id="timeline" name="timeline"
+                      value={form.timeline} onChange={handleChange}
+                      className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors bg-white text-gray-700"
+                    >
+                      <option value="">Sélectionner…</option>
+                      <option>Au plus vite</option>
+                      <option>Dans les 3 mois</option>
+                      <option>Dans les 6 mois</option>
+                      <option>Dans l&apos;année à venir</option>
+                      <option>Pas encore défini</option>
+                    </select>
+                  </div>
+                </div>
+
                 <div>
                   <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1.5">Message / Description du projet <span className="text-red-500">*</span></label>
                   <textarea
-                    id="message" name="message" required rows={6}
+                    id="message" name="message" required rows={5}
                     value={form.message} onChange={handleChange}
                     className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors resize-none"
-                    placeholder="Décrivez votre projet ou votre question..."
+                    placeholder="Décrivez votre projet ou votre question…"
                   />
                 </div>
                 <button type="submit" className="w-full bg-[#1B3A6B] text-white font-semibold py-4 rounded-lg hover:bg-[#0f2347] transition-colors">
