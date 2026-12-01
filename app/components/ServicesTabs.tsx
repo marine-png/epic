@@ -43,7 +43,7 @@ export default function ServicesTabs({
                     <Icon size={14} style={{ color: isOpen ? color : dark ? 'rgba(255,255,255,0.4)' : 'rgba(0,0,0,0.28)' }} />
                   </div>
                   <span className="text-sm font-semibold" style={{
-                    color: isOpen ? (dark ? 'white' : '#0f1e3c') : dark ? 'rgba(255,255,255,0.6)' : 'rgba(0,0,0,0.45)',
+                    color: dark ? 'white' : (isOpen ? '#0f1e3c' : 'rgba(0,0,0,0.65)'),
                   }}>
                     {s.title}
                   </span>
@@ -57,18 +57,18 @@ export default function ServicesTabs({
                   <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.22 }} className="overflow-hidden">
                     <div className="px-5 pb-5 pt-1">
-                      <p className={`text-sm leading-relaxed mb-3 ${dark ? 'text-white/60' : 'text-gray-500'}`}>{s.desc}</p>
+                      <p className={`text-sm leading-relaxed mb-3 ${dark ? 'text-white/80' : 'text-gray-500'}`}>{s.desc}</p>
                       {s.bullets && (
                         <ul className="space-y-1 mb-3">
                           {s.bullets.map(b => (
-                            <li key={b} className={`flex items-start gap-2 text-xs ${dark ? 'text-white/45' : 'text-gray-400'}`}>
+                            <li key={b} className={`flex items-start gap-2 text-xs ${dark ? 'text-white/65' : 'text-gray-400'}`}>
                               <span className="mt-1.5 w-1 h-1 rounded-full flex-shrink-0" style={{ backgroundColor: color }} />{b}
                             </li>
                           ))}
                         </ul>
                       )}
                       {s.livrable && (
-                        <p className={`text-xs font-semibold border-t pt-3 mt-1 ${dark ? 'border-white/10' : 'border-gray-100'}`} style={{ color }}>
+                        <p className={`text-xs font-semibold border-t pt-3 mt-1 ${dark ? 'border-white/20 text-white/80' : 'border-gray-100'}`} style={dark ? {} : { color }}>
                           Livrable : {s.livrable}
                         </p>
                       )}
