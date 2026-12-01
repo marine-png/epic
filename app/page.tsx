@@ -121,9 +121,9 @@ export default function Home() {
   return (
     <>
       {/* Hero — split layout */}
-      <section className="bg-[#0f1e3c] text-white flex flex-col lg:flex-row items-center overflow-hidden">
+      <section className="bg-[#0f1e3c] text-white flex flex-col lg:flex-row items-center overflow-hidden pt-20">
         {/* Gauche — texte + CTA */}
-        <div className="flex-1 flex flex-col justify-center px-10 md:px-16 lg:pl-28 lg:pr-8 xl:pl-36 xl:pr-10 pt-24 pb-10 lg:py-14">
+        <div className="flex-1 flex flex-col justify-center px-10 md:px-16 lg:pl-28 lg:pr-8 xl:pl-36 xl:pr-10 py-16 lg:py-20">
           <AnimatedHeroTitle />
           <p className="text-lg text-white/75 leading-relaxed mb-4 max-w-lg">
             Chez EPIC, nous accompagnons particuliers, entrepreneurs et investisseurs dans leurs projets en France. Nos conseillers vous guident à chaque étape avec une approche globale, claire et personnalisée.
@@ -140,7 +140,7 @@ export default function Home() {
         </div>
 
         {/* Droite — logo */}
-        <div className="flex-1 flex items-center justify-center lg:justify-start relative py-10 lg:py-0 lg:pl-4 lg:pr-16 xl:pr-24">
+        <div className="flex-1 flex items-center justify-center lg:justify-start relative py-10 lg:py-20 lg:pl-4 lg:pr-16 xl:pr-24">
           {/* Glow doré derrière le logo */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
             <div className="w-[600px] h-[600px] rounded-full bg-[#C9A96E]/8 blur-3xl" />
