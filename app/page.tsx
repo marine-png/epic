@@ -255,10 +255,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Blog / Conseils */}
-      <section className="py-10 bg-white">
+      {/* Blog / Conseils — masqué jusqu'à la création des sous-pages */}
+      {/* <section className="py-10 bg-white">
         <FeatureCarousel />
-      </section>
+      </section> */}
 
       {/* CTA final — Typewriter */}
       <section className="py-16 bg-white relative overflow-hidden">
