@@ -233,10 +233,10 @@ export default function Home() {
           <div className="lg:w-2/5 flex-shrink-0">
             <div className="w-16 h-1 bg-[#C9A96E] mb-6" />
             <h2 className="text-3xl md:text-4xl font-bold text-[#0f1e3c] uppercase leading-tight mb-6">
-              Pourquoi nous<br />choisir ?
+              Pourquoi faire<br />appel à nous ?
             </h2>
             <p className="text-gray-500 text-sm leading-relaxed mb-8 max-w-xs">
-              Chez EPIC, nous combinons expertise, réactivité et approche sur mesure pour chaque projet, en France et à l&apos;international.
+              Chez EPIC, nous combinons expertise, réactivité et approche sur mesure pour concrétiser vos projets en France, pour une clientèle locale et internationale.
             </p>
             <Link
               href="/a-propos"
