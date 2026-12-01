@@ -42,9 +42,9 @@ const poles = [
     lightColor: '#FDF3EC',
     Icon: Building2,
     services: [
-      'Recherche de locaux professionnels',
-      'Acquisition de fonds de commerce',
-      'Accompagnement sur vos investissements immobiliers',
+      'Achat de résidence principale ou secondaire',
+      'Investissement locatif et acquisition de fonds de commerce',
+      'Accompagnement sur mesure partout en France',
     ],
   },
 ];
