@@ -61,7 +61,7 @@ export default function Footer() {
             <li><Link href="/a-propos" className="text-sm text-gray-400 hover:text-white transition-colors">Notre équipe</Link></li>
             <li><Link href="/a-propos" className="text-sm text-gray-400 hover:text-white transition-colors">Notre approche</Link></li>
             <li><Link href="/contact" className="text-sm text-gray-400 hover:text-white transition-colors">Nous contacter</Link></li>
-            <li><a href="mailto:contact@epi-conseil.com" className="text-sm text-gray-400 hover:text-white transition-colors">contact@epi-conseil.com</a></li>
+            <li><a href="mailto:contact@epic-conseil.fr" className="text-sm text-gray-400 hover:text-white transition-colors">contact@epic-conseil.fr</a></li>
           </ul>
         </div>
       </div>

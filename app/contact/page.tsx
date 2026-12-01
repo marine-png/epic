@@ -198,7 +198,7 @@ export default function ContactPage() {
                 <div className="w-10 h-10 rounded-full bg-[#EEF3FB] flex items-center justify-center flex-shrink-0">✉️</div>
                 <div>
                   <p className="text-xs text-gray-400 mb-1 uppercase tracking-wider font-medium">Email</p>
-                  <a href="mailto:contact@epi-conseil.com" className="text-sm font-semibold text-[#1B3A6B] hover:underline">contact@epi-conseil.com</a>
+                  <a href="mailto:contact@epic-conseil.fr" className="text-sm font-semibold text-[#1B3A6B] hover:underline">contact@epic-conseil.fr</a>
                 </div>
               </div>
 
