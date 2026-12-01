@@ -43,6 +43,16 @@ const services = [
     ],
     livrable: "Plan d'investissement adapté à votre profil.",
   },
+  {
+    title: "Optimisation fiscale",
+    desc: "Nous analysons votre situation pour identifier les leviers d'optimisation dans le respect du cadre légal français, et vous proposons des stratégies adaptées à votre profil et à vos objectifs patrimoniaux.",
+    bullets: [
+      "Réduction de la charge fiscale dans le cadre légal",
+      "Montages patrimoniaux adaptés (SCI, holding, assurance-vie)",
+      "Conseil sur les dispositifs fiscaux disponibles (PER, loi Girardin, etc.)",
+    ],
+    livrable: "Stratégie fiscale personnalisée.",
+  },
 ];
 
 const steps = [
@@ -64,15 +74,6 @@ export default function PatrimoinePage() {
         activeLetter="P"
       />
 
-      {/* Note exclusivité */}
-      <section className="py-8 bg-[#EEFAF4] border-b border-[#2D6A4F]/10">
-        <div className="max-w-4xl mx-auto px-6">
-          <p className="text-sm text-[#2D6A4F] font-medium text-center">
-            Notre accompagnement s&apos;adresse exclusivement aux ressortissants français, avec une parfaite maîtrise du cadre fiscal et juridique en France.
-          </p>
-        </div>
-      </section>
-
       {/* Services */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6">
@@ -80,7 +81,7 @@ export default function PatrimoinePage() {
             services={services}
             color={COLOR}
             dark={false}
-            image="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200"
+            image="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200"
             heading="Nos services Patrimoine"
           />
           <div className="text-center mt-12">
