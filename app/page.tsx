@@ -121,9 +121,9 @@ export default function Home() {
   return (
     <>
       {/* Hero — split layout */}
-      <section className="bg-[#0f1e3c] text-white flex flex-col lg:flex-row items-center overflow-hidden lg:pt-20">
+      <section className="bg-[#0f1e3c] text-white flex flex-col lg:flex-row items-center overflow-hidden">
         {/* Gauche — texte + CTA */}
-        <div className="flex-1 flex flex-col justify-center px-10 md:px-16 lg:pl-28 lg:pr-8 xl:pl-36 xl:pr-10 pt-32 pb-16 lg:py-20">
+        <div className="flex-1 flex flex-col justify-center px-10 md:px-16 lg:pl-28 lg:pr-8 xl:pl-36 xl:pr-10 pt-24 pb-10 lg:py-14">
           <AnimatedHeroTitle />
           <p className="text-lg text-white/75 leading-relaxed mb-4 max-w-lg">
             Chez EPIC, nous accompagnons entrepreneurs et investisseurs dans leurs projets en France. Nos conseillers vous guident à chaque étape avec une approche globale, claire et personnalisée.
