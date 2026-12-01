@@ -106,7 +106,7 @@ export default function ContactPage() {
                       id="country" name="country" type="text"
                       value={form.country} onChange={handleChange}
                       className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#1B3A6B] focus:ring-1 focus:ring-[#1B3A6B] transition-colors"
-                      placeholder="France, Belgique, Canada…"
+                      placeholder="France, Belgique, Pays-Bas…"
                     />
                   </div>
                 </div>
@@ -220,26 +220,6 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-[#0f1e3c] text-white rounded-2xl p-6">
-              <p className="text-sm font-semibold text-[#C9A96E] mb-2">Notre promesse</p>
-              <p className="text-sm text-white/75 leading-relaxed">Nous traitons chaque projet avec confidentialité et un suivi personnalisé. Chaque demande reçoit une réponse dédiée de notre équipe d&apos;experts.</p>
-            </div>
-
-            {/* Pôles */}
-            <div className="space-y-3">
-              <p className="text-sm font-medium text-gray-500">Nos pôles d&apos;expertise</p>
-              {[
-                { label: 'Entreprise', color: '#1B3A6B', href: '/entreprise' },
-                { label: 'Patrimoine', color: '#2D6A4F', href: '/patrimoine' },
-                { label: 'Immobilier', color: '#C9601A', href: '/immobilier' },
-              ].map((p) => (
-                <a key={p.label} href={p.href} className="flex items-center gap-3 p-3 rounded-lg border border-gray-100 hover:shadow-sm transition-all">
-                  <span className="w-3 h-3 rounded-full" style={{ backgroundColor: p.color }} />
-                  <span className="text-sm font-medium text-gray-700">{p.label}</span>
-                  <span className="ml-auto text-gray-300 text-xs">→</span>
-                </a>
-              ))}
-            </div>
           </div>
         </div>
       </section>
