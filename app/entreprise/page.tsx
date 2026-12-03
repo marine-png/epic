@@ -17,18 +17,17 @@ const services = [
     title: "Étude de faisabilité & financement",
     desc: "Nous analysons la cohérence globale de votre projet et évaluons votre capacité de financement avant toute décision, pour vous permettre d'avancer avec clarté et sécurité.",
     bullets: ["Évaluation du prix d'acquisition au regard des performances financières", "Analyse de votre capacité d'emprunt et de la faisabilité du projet", "Validation globale avant tout engagement (compromis, négociation)"],
-    livrable: "Synthèse complète avec recommandations financières.",
+    livrable: "Remise d'une synthèse complète.",
   },
   {
     title: "Intermédiation",
     desc: "Nous coordonnons l'ensemble des parties prenantes de votre projet — banques, notaires, experts-comptables, avocats — pour fluidifier les échanges et vous éviter de gérer chaque interlocuteur séparément.",
-    livrable: "Suivi coordonné jusqu'à la finalisation de votre projet.",
   },
   {
     title: "Business plan & prévisionnel financier",
     desc: "Nous construisons des prévisionnels financiers complets et structurés (société d'exploitation, SCI, holding si nécessaire) pour vos demandes de financement.",
     bullets: ["Analyse de la viabilité du projet", "Simulation de rentabilité", "Construction du plan de financement"],
-    livrable: "Prévisionnels détaillés accompagnés d'un document explicatif.",
+    livrable: "Remise d'un prévisionnels détaillés accompagnés d'un document explicatif.",
   },
   {
     title: "Accompagnement bancaire",
