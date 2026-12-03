@@ -49,7 +49,7 @@ const services = [
       "Montage et optimisation du dossier de financement",
       "Coordination avec les banques et suivi des négociations",
     ],
-    livrable: "Dossier de financement structuré et accompagnement bancaire.",
+    livrable: "Remise d'un dossier de financement structuré et accompagnement bancaire.",
   },
 ];
 
