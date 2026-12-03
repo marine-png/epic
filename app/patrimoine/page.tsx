@@ -21,7 +21,6 @@ const services = [
       "Optimisation fiscale dans le respect du cadre légal",
       "Mise en place de stratégies personnalisées pour valoriser votre patrimoine",
     ],
-    livrable: "Stratégie patrimoniale personnalisée.",
   },
   {
     title: "Transmission et succession",
@@ -31,7 +30,6 @@ const services = [
       "Optimisation fiscale de la succession",
       "Structuration des donations et protection des proches",
     ],
-    livrable: "Plan de transmission structuré.",
   },
   {
     title: "Investissements et diversification",
@@ -41,7 +39,6 @@ const services = [
       "Sélection de solutions immobilières et financières",
       "Suivi et optimisation de votre portefeuille",
     ],
-    livrable: "Plan d'investissement adapté à votre profil.",
   },
   {
     title: "Optimisation fiscale",
@@ -51,7 +48,6 @@ const services = [
       "Montages patrimoniaux adaptés (SCI, holding, assurance-vie)",
       "Conseil sur les dispositifs fiscaux disponibles (PER, loi Girardin, etc.)",
     ],
-    livrable: "Stratégie fiscale personnalisée.",
   },
 ];
 
